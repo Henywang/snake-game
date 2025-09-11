@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>贪吃蛇游戏</h1>
+            <div class="score-display">
+                <span>得分: <span id="score">0</span></span>
+                <span>最高分: <span id="highScore">0</span></span>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-area">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div class="game-over" id="gameOver">
+                    <h2>游戏结束</h2>
+                    <p>最终得分: <span id="finalScore">0</span></p>
+                    <button class="restart-btn" onclick="restartGame()">重新开始</button>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <div class="speed-controls">
+                    <h3>游戏速度</h3>
+                    <div class="speed-buttons">
+                        <button class="speed-btn active" data-speed="slow">Slow</button>
+                        <button class="speed-btn" data-speed="medium">Medium</button>
+                        <button class="speed-btn" data-speed="fast">Fast</button>
+                    </div>
+                </div>
+                
+                <div class="game-controls">
+                    <button class="control-btn pause-btn" id="pauseBtn">Pause</button>
+                    <button class="control-btn exit-btn" id="exitBtn">Exit</button>
+                    <button class="control-btn reset-btn" id="resetHighScoreBtn">重置最高分</button>
+                </div>
+                
+                <div class="instructions">
+                    <h3>游戏说明</h3>
+                    <p>使用方向键控制贪吃蛇移动</p>
+                    <p>吃到食物可以增长身体和得分</p>
+                    <p>避免撞到墙壁或自己的身体</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
